@@ -33,10 +33,10 @@ class Rectangle{
 
         }
 
-        Rectangle(int dimmension){ /* To achieve constructors overload another constructor must
+        Rectangle(int dimension){ /* To achieve constructors overload another constructor must
         be developed, different from the first, by adding a parameter for example */
 
-            width=dimmension;
+            width=dimension;
 
             height=4;
 
